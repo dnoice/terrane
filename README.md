@@ -13,8 +13,8 @@
 
 ✒ Changelog:
     - 1.30.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The run
-      examples take a generic folder, the wordmark row names the owner as the
-      owner, and placeholders such as <folder> are escaped so they render.
+      examples take a generic folder, the wordmark row carries no personal
+      name, and placeholders such as <folder> are escaped so they render.
     - 1.30.0 (11/15/2026) [dendogg + Anthropic - Claude Opus 5.5] —
       What was verified records Compare as merged into `main`, with
       the look before the merge and the check run on the merge; What

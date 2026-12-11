@@ -14,8 +14,9 @@
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
-    - 1.1.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — Its header,
-      a comment and the header it writes name the owner as the owner.
+    - 1.1.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — Its header's
+      prose, a comment and the prose of the header it writes carry no
+      personal name.
     - 1.1.0 (11/12/2026) [dendogg + Anthropic - Claude Opus 5.5] — Reads
       the framed wordmark (TERRANE-wordmark-framed.svg) that Dennis set
       the style for in TER.svg: per letter a shadow, a face and its frame

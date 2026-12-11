@@ -13,7 +13,7 @@
 
 ✒ Changelog:
     - 1.24.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The prose
-      names the owner as the owner, and placeholders such as <name> are
+      carries no personal name, and placeholders such as <name> are
       escaped so they render.
     - 1.24.0 (11/15/2026) [dendogg + Anthropic - Claude Opus 5.5] —
       Compare is on `main`, after a look in the demo world that kept a

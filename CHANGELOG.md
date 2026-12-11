@@ -4,7 +4,7 @@
     - File Name: CHANGELOG.md
     - Relative Path: CHANGELOG.md
     - Artifact Type: docs
-    - Version: 1.21.1
+    - Version: 1.21.2
     - Date: 12/10/2026
     - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
@@ -12,10 +12,11 @@
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 1.21.2 (12/10/2026) — Eight entries say what changed and why with no
+      stand-in for a person, mostly in the passive.
     - 1.21.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
-      entries' prose names the owner as the owner, on the owner's ruling of
-      12/10/2026; placeholders such as <name> are escaped so they render, and
-      three __terrane names are set as code.
+      entries' prose carries no personal name; placeholders such as <name>
+      are escaped so they render, and three __terrane names are set as code.
     - 1.21.0 (11/15/2026) [dendogg + Anthropic - Claude Opus 5.5] — Records the Compare tab:
       app.js 1.23.0, index.html 1.10.0, features.js 1.8.0, landmarks.js 1.5.0, icons.js
       1.5.0, terrane.css 2.8.0 and palette.js 1.4.0, whose 1.20.0, 1.7.0, 1.5.0, 1.2.0,
@@ -268,7 +269,7 @@ short form is kept too.
 
 - 1.19.0 (11/14/2026) [dendogg + Anthropic - Claude Opus 5.5] — The right panel is called the right
   panel: ] is labelled "Hide or show the right panel" and says so; the Guide's row reads "Hide
-  ledger / right panel". In full: on the owner's ruling the panel letters go, A over the ledger
+  ledger / right panel". In full: the panel letters go, A over the ledger
   and B over the inspector's side, since they clashed with the tab strips and named nothing a
   person needed. The words follow: togglePanel says "Right panel hidden. ] shows it again." or
   "Right panel shown, on Preview. ] hides it.", where it said "Panel B". The code's own names
@@ -333,8 +334,8 @@ short form is kept too.
   kept choice and the one taken, so every browser that opens a service started with --flavor
   blender starts in Blender's flavor once. A flavor chosen in the guide afterwards is kept as
   before and survives reloads, until a launch names a different flavor. Where storage is
-  refused the launch flavor holds for the page. Asked for by the owner, so the local service
-  opens in Blender's hands.
+  refused the launch flavor holds for the page. The local service thus opens in Blender's
+  hands.
 
 - 1.15.0 (11/14/2026) [dendogg + Anthropic - Claude Opus 5.5] — The sheet's polish: the ledger
   head in two rows (the count and its tools, then the keys over the columns; Select all an icon)
@@ -648,7 +649,7 @@ short form is kept too.
   error notice, which now carries the service's own sentence.
 - 1.8.0 (11/13/2026) [dendogg + Anthropic - Claude Opus 5.5] — Single-key shortcuts are
   off unless turned on in the guide: letters, digits and signs act while the world or the
-  ledger list has focus, and Ctrl and Alt chords act everywhere. This was the owner's call after
+  ledger list has focus, and Ctrl and Alt chords act everywhere. That default was chosen after
   the hardening pass offered the setting with shortcuts on. A first key pressed before
   anything has focus therefore does nothing until the world is clicked or tabbed to; the
   page still leaves focus alone on load, so the skip link stays the first stop for Tab.
@@ -746,7 +747,7 @@ short form is kept too.
 - 1.9.0 (11/14/2026) [dendogg + Anthropic - Claude Opus 5.5] — The A and B squares leave the panel
   heads, so each tab strip runs the panel's full width; the view tools' ] toggle is named for the
   right panel. In full: span.ref "A" in the ledger's head and span.ref "B" in the inspector's are
-  removed, on the owner's ruling that the letters clashed with the tabs and their style. The
+  removed, since the letters clashed with the tabs and their style. The
   toggle's title reads "Show or hide the right panel (])" and its aria-label "Show or hide the
   right panel".
 
@@ -1073,7 +1074,7 @@ short form is kept too.
 
 - 1.11.0 (11/14/2026) [dendogg + Anthropic - Claude Opus 5.5] — A machined finish: a narrow bevel
   with a gentle lean, flat lids, a satin roughness (0.6); pins are slimmer and lit as the boxes are.
-  In full: the first part of the precise terrain, an art direction the owner brought for the
+  In full: the first part of the precise terrain, an art direction set for the
   world: precision-cut solids in a satin finish rather than moulded plastic. The bevel had
   been 16 % of a box's shortest side (6 % of its footprint), at least 1.6 pixels and leaning
   the normal by 1.15, so every rim caught a band of light and large masses looked inflated;
@@ -1087,7 +1088,7 @@ short form is kept too.
 - 1.10.0 (11/14/2026) [dendogg + Anthropic - Claude Opus 5.5] — A drag whose motion is none
   leaves the view alone and takes no grabbing cursor, so Blender's left and right buttons only
   click. In full: flavors.js 1.1.0 gives Blender's left and right buttons the motion none, on
-  the owner's account of Blender's hands: the left button selects and never moves the scene, and
+  the way Blender's hands work: the left button selects and never moves the scene, and
   the right button opens a menu. Until then those presses fell back to Terrane's own meanings,
   so a left drag slid the ground and a right drag orbited. Past the five-pixel slop the press is
   no longer a click, so nothing is selected and no menu opens, and the pointer moves nothing. A
@@ -1102,7 +1103,7 @@ short form is kept too.
   its heading on the level as the pointer goes up or down and turns it as it goes left or right.
   A middle press released without moving, a second within 450 ms and 8 px of the first, calls
   overview() when the flavor's overview is 'middle'. The default is Terrane's flavor. It keeps
-  what the drags meant before, except the middle button, which, on the owner's ruling, now grabs
+  what the drags meant before, except the middle button, which now grabs
   the ground and moves it, with Shift orbiting the grabbed point; Blender's flavor keeps
   Blender's orbit.
 

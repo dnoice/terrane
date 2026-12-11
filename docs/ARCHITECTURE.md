@@ -13,7 +13,7 @@
 
 ✒ Changelog:
     - 1.18.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The prose
-      names the owner as the owner, and placeholders such as <folder> are
+      carries no personal name, and placeholders such as <folder> are
       escaped so they render.
     - 1.18.0 (11/15/2026) [dendogg + Anthropic - Claude Opus 5.5] —
       Compare, on branch `tab-compare`. It adds no route: the service

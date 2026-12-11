@@ -13,7 +13,7 @@
 
 ✒ Changelog:
     - 1.18.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
-      wordmark script's line names the owner as the owner.
+      wordmark script's line carries no personal name.
     - 1.18.0 (11/15/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
       test script ends with tools/compare-test.mjs, the Node check of the
       Compare tab's diff (web/js/diff.js).
