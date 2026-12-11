@@ -6,12 +6,18 @@
  *     - File Name: snapshot.mjs
  *     - Relative Path: tools/snapshot.mjs
  *     - Artifact Type: CLI
- *     - Version: 1.0.0
- *     - Date: 11/11/2026
- *     - Update: Wednesday, November 11, 2026
+ *     - Version: 1.0.1
+ *     - Date: 12/10/2026
+ *     - Update: Thursday, December 10, 2026
  *     - Author: Dennis 'dendogg' Smaltz
  *     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
  *     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
+ *
+ * ✒ Changelog:
+ *     - 1.0.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
+ *       usage example takes a generic folder.
+ *     - 1.0.0 (11/11/2026) [dendogg + Anthropic - Claude Opus 5.5] — First
+ *       version.
  *
  * ✒ Description:
  *     Records the structure of a real directory into a structure database
@@ -31,7 +37,7 @@
  *     npm run snapshot -- <directory>
  *
  * ✒ Examples:
- *     npm run snapshot -- "C:\Users\DnnsS\OneDrive\Desktop\dd1\projects"
+ *     npm run snapshot -- "C:\work\projects"
  *     node tools/snapshot.mjs ~/Music --out ./snaps
  *     node tools/snapshot.mjs D:\archive --every 60
  *

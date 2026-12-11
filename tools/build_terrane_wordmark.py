@@ -6,14 +6,17 @@
     - File Name: build_terrane_wordmark.py
     - Relative Path: tools/build_terrane_wordmark.py
     - Artifact Type: python
-    - Version: 1.0.0
-    - Date: 11/12/2026
-    - Update: Thursday, November 12, 2026
+    - Version: 1.0.1
+    - Date: 12/10/2026
+    - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 1.0.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — Its header,
+      comments and the header and description it writes name the owner as the
+      owner.
     - 1.0.0 (11/12/2026) [dendogg + Anthropic - Claude Opus 5.5] — Builds
       the framed TERRANE wordmark from Dennis's TER.svg (his T, E and R in
       the framed style) and his N from R-N.svg, with a drafted A, at his
@@ -23,14 +26,14 @@
 ✒ Description:
     Writes web/assets/logos/TERRANE-wordmark-framed.svg: every letter is
     a near-white face inside a frame of colour strips, over a soft shadow,
-    the way Dennis drew the T in TER.svg. His T, E and R keep their own
+    the way the owner drew the T in TER.svg. His T, E and R keep their own
     geometry and positions; their strips are coloured by one rule (below)
     read off his T. His N from R-N.svg is scaled to the same cap height
     and framed by the same construction; the A is drafted in the language
     of his R. The second R and E are copies.
 
 ✒ Key Features:
-    - The colour rule, read off Dennis's T, which it reproduces exactly:
+    - The colour rule, read off the owner's T, which it reproduces exactly:
         Vertical strips carry the colour. A strip on a left-facing side
         is warm, a right-facing one cool. It is light (tan, light blue)
         when its top meets an up-facing edge, and dark (brown, dark blue)
@@ -43,7 +46,7 @@
         after it, along the chord between the run's outer corners.
         An edge is horizontal-class when it runs more across than down
         (the chamfers and both diagonals of the N count as horizontal).
-    - Frame construction for the new letters (N, A), matching how Dennis
+    - Frame construction for the new letters (N, A), matching how the owner
       cut his: the strips are 18.5 units wide (his 5.5155 at his scale).
       At each corner the more horizontal strip owns the corner square:
       at an outer corner it is cut square through the mitre point, at an
@@ -54,7 +57,7 @@
       as in his R.
     - Faces are near-white #f1f4f0 (his T face) on every letter
     - Shadows: each letter's silhouette (face and frame, counters left
-      open) in black, blurred with Dennis's T shadow: stdDeviation 17.29
+      open) in black, blurred with the owner's T shadow: stdDeviation 17.29
       in document units and his filter region
     - Self-checks: every generated frame tiles its band (mitre offset of
       the body less the body) within 0.1% with no overlaps, and every one
@@ -73,9 +76,9 @@
 
 ✒ Command-Line Arguments:
     Sources:
-        --ter PATH    Dennis's framed T, E, R (default:
+        --ter PATH    the owner's framed T, E, R (default:
                       web/assets/temp/TER.svg)
-        --rn PATH     Dennis's R and N (default: web/assets/temp/R-N.svg)
+        --rn PATH     the owner's R and N (default: web/assets/temp/R-N.svg)
     Output:
         --out PATH    Default: web/assets/logos/TERRANE-wordmark-framed.svg
 
@@ -84,7 +87,7 @@
         Required: shapely >= 2.0, svgelements >= 1.9
         Standard library: argparse, math, datetime, pathlib
     - Compatible platforms: Linux, Windows, macOS (Python 3.10+)
-    - The A is a draft; T, E, R and N are Dennis's drawings
+    - The A is a draft; T, E, R and N are the owner's drawings
 ---------
 """
 # /// script
@@ -102,7 +105,7 @@ from shapely.geometry import LineString, Point, Polygon
 from shapely.ops import unary_union
 from svgelements import SVG, Close, Line, Matrix, Move, Path, Shape
 
-# ── palette (Dennis's four pigments and the face) ──────────────────────────
+# ── palette (the owner's four pigments and the face) ──────────────────────────
 TAN, BROWN, LB, DB = '#d3b981', '#9d621e', '#78b2cd', '#34749a'
 FACE = '#f1f4f0'
 SHADOW = '#000000'
@@ -225,7 +228,7 @@ def outer_vertices(p: Path):
             raise ValueError('the outer contour of a letter must be straight lines')
     if math.dist(pts[0], pts[-1]) < 1e-6:
         pts.pop()
-    # Drop jogs shorter than half a unit (Dennis's R has a 0.05-unit step
+    # Drop jogs shorter than half a unit (the owner's R has a 0.05-unit step
     # in its stem) and points on a straight run, until nothing changes.
     changed = True
     while changed and len(pts) > 3:
@@ -335,7 +338,7 @@ def run_chord(edges, members):
 
 
 def frame_pieces(edges, body: Polygon):
-    """Strip polygons for each edge, cut the way Dennis cuts his frames."""
+    """Strip polygons for each edge, cut the way the owner cuts his frames."""
     n = len(edges)
 
     turn = sum(e.a[0] * e.b[1] - e.b[0] * e.a[1] for e in edges)    # orientation of the contour
@@ -434,7 +437,7 @@ def paint_letter(letter: Letter, outer_verts, piece_edges=None, bends=()):
     """Colour a letter's strips by the rule.
 
     piece_edges gives each strip's body edge when the strips were built
-    here; for Dennis's own pieces the edge is found by overlap. A piece
+    here; for the owner's own pieces the edge is found by overlap. A piece
     named in bends turns a corner from a horizontal run onto a vertical
     (his R's leg piece takes in the notch under the bowl): it takes that
     run's gradient, which ends in the vertical's colour.
@@ -502,7 +505,7 @@ def built_letter(ch, verts, counters, names):
 
 
 def letter_a(x0):
-    """Drafted A in the language of Dennis's TER R (document units)."""
+    """Drafted A in the language of the owner's TER R (document units)."""
     w, stem = 340.0, 75.56
     top, base = CAP_TOP, CAP_BOTTOM
     cham_x, cham_y = 40.81, 32.52            # his R's top-right chamfer
@@ -522,7 +525,7 @@ def letter_a(x0):
 
 
 def letter_n(rn_path: FsPath, x0):
-    """Dennis's N from R-N.svg, scaled to the cap height of his TER letters."""
+    """The owner's N from R-N.svg, scaled to the cap height of his TER letters."""
     svg = SVG.parse(str(rn_path), reify=True)
     src = next(el for el in svg.elements() if isinstance(el, Shape) and el.id == 'path134')
     p = path_d(src)
@@ -563,18 +566,18 @@ HEADER = '''<?xml version="1.0" encoding="UTF-8" standalone="no"?>
 
 ✒ Changelog:
     - 1.0.0 (11/12/2026) [dendogg + Anthropic - Claude Opus 5.5] — TERRANE
-      in the framed style Dennis set in TER.svg, finished at his direction
+      in the framed style the owner set in TER.svg, finished at his direction
       with near-white faces: his T, E and R, his N from R-N.svg, a drafted
       A, and copies for the second R and E.
 
 ✒ Description:
-    The TERRANE wordmark with every letter built like Dennis's T mark: a
+    The TERRANE wordmark with every letter built like the owner's T mark: a
     near-white face inside a frame of colour strips, over a soft shadow.
     Generated by tools/build_terrane_wordmark.py; edit TER.svg or R-N.svg
     and run it again rather than editing this file by hand.
 
 ✒ Key Features:
-    - Letters: T, E and R are Dennis's (TER.svg, his geometry and
+    - Letters: T, E and R are the owner's (TER.svg, his geometry and
       positions); N is his (R-N.svg) scaled to the same cap height and
       framed by the same cut; A is a draft in the language of his R
       (chamfered top corners, his R's bar heights and counter radius);
@@ -724,7 +727,7 @@ def build_svg(letters, width, height, out: FsPath):
           </cc:Agent>
         </dc:contributor>
         <dc:language>en</dc:language>
-        <dc:description>The TERRANE wordmark in the framed style of Dennis's T mark: near-white faces inside frames of tan, brown, light-blue and dark-blue strips, over soft shadows. T, E, R and N are Dennis's; A is a draft.</dc:description>
+        <dc:description>The TERRANE wordmark in the framed style of the owner's T mark: near-white faces inside frames of tan, brown, light-blue and dark-blue strips, over soft shadows. T, E, R and N are the owner's; A is a draft.</dc:description>
         <dc:subject>
           <rdf:Bag>
             <rdf:li>Terrane</rdf:li>

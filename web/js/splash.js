@@ -5,14 +5,16 @@
  *     - File Name: splash.js
  *     - Relative Path: web/js/splash.js
  *     - Artifact Type: javascript
- *     - Version: 2.1.0
- *     - Date: 11/12/2026
- *     - Update: Thursday, November 12, 2026
+ *     - Version: 2.1.1
+ *     - Date: 12/10/2026
+ *     - Update: Thursday, December 10, 2026
  *     - Author: Dennis 'dendogg' Smaltz
  *     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
  *     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
  *
  * ✒ Changelog:
+ *     - 2.1.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
+ *       description and a comment name the owner as the owner.
  *     - 2.1.0 (11/12/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
  *       wordmark is the framed TERRANE in the style Dennis set in TER.svg:
  *       each letter a shadow, a near-white face and its frame strips.
@@ -38,7 +40,7 @@
  * ✒ Key Features:
  *     - Intro, about 6.7 s, in six movements:
  *         1. Survey set-up: frame, origin stake, construction lines on
- *            Dennis's cell grid, the ground line and the depth ticks
+ *            the owner's cell grid, the ground line and the depth ticks
  *         2. Strata deposit: the 15 cells settle bottom-up as hatched
  *            sediment, the stem first, then the crossbar spreading out
  *            from the keystone
@@ -53,7 +55,7 @@
  *       around the inlay channel; repeats until done()
  *     - Exit, 1.1 s: a scan line climbs the sheet and wipes it away; each
  *       cell, letter and line of text lifts off just as the line reaches it
- *     - Cutting plan from Dennis's grid: 9 crossbar columns, 6 stem rows.
+ *     - Cutting plan from the owner's grid: 9 crossbar columns, 6 stem rows.
  *       Cells overlap by 3 units of identical artwork so moving cells never
  *       open cracks; at rest the sheet shows the whole finished T
  *     - done() during the intro plays the rest of it at 2.5 times speed,
@@ -285,7 +287,7 @@ function buildSheet(host) {
   wm.style.setProperty('--splash-wm-ratio', String(WORDMARK.width / WORDMARK.height));
   const wmDefs = svgEl('defs', {}, wm);
   addWordmarkGradients(wmDefs, 'tsp-wm');
-  // Dennis's letter shadow: the silhouette in black under a soft blur,
+  // The owner's letter shadow: the silhouette in black under a soft blur,
   // with the filter region he set on the T in TER.svg.
   const wmBlur = svgEl('filter', { id: 'tsp-wm-blur', x: -0.10341571, y: -0.11624234, width: 1.2068314, height: 1.2324847, 'color-interpolation-filters': 'sRGB' }, wmDefs);
   svgEl('feGaussianBlur', { stdDeviation: WORDMARK.blur }, wmBlur);

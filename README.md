@@ -4,14 +4,17 @@
     - File Name: README.md
     - Relative Path: README.md
     - Artifact Type: docs
-    - Version: 1.30.0
-    - Date: 11/15/2026
-    - Update: Sunday, November 15, 2026
+    - Version: 1.30.1
+    - Date: 12/10/2026
+    - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 1.30.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The run
+      examples take a generic folder, the wordmark row names the owner as the
+      owner, and placeholders such as <folder> are escaped so they render.
     - 1.30.0 (11/15/2026) [dendogg + Anthropic - Claude Opus 5.5] —
       What was verified records Compare as merged into `main`, with
       the look before the merge and the check run on the merge; What
@@ -329,7 +332,7 @@ npm start -- C:\temp\terrane-demo
 Requires Node.js 22.5 or newer. Nothing to install.
 
 ```bash
-node server/terrane.mjs "C:\Users\DnnsS\OneDrive\Desktop\dd1\projects"
+node server/terrane.mjs "C:\work\projects"
 ```
 
 The service prints its address (`http://127.0.0.1:4173/`) and opens it in
@@ -480,7 +483,7 @@ Development runs against a recorded copy of a real directory, so nothing
 real can be changed by a bug, a test or a half-built feature.
 
 ```bash
-npm run dev -- --target "C:\Users\DnnsS\OneDrive\Desktop\dd1\projects"
+npm run dev -- --target "C:\work\projects"
 npm run dev
 ```
 
@@ -516,7 +519,7 @@ It does four things:
 | `node tools/make-synthetic.mjs --entries 1m --out <folder>` | A synthetic structure snapshot of a million entries; see Synthetic snapshots and the scale harness |
 | `node tools/scale.mjs` | Measure the page and the service over synthetic trees of 100k, 400k, 1M, 2M and 5M entries; `--nogl`, `--service-only` and `--points` choose the run |
 | `npm run vendor -- --check` | Verify the vendored browser libraries against their recorded digests |
-| `npm run wordmark` | Rebuild the framed wordmark from Dennis's `TER.svg` and `R-N.svg` (Python with svgelements and shapely) |
+| `npm run wordmark` | Rebuild the framed wordmark from the owner's `TER.svg` and `R-N.svg` (Python with svgelements and shapely) |
 | `npm run mark` | Rebuild `web/js/terrane-mark.js` from the T drawings and the framed wordmark; run it after `npm run wordmark` |
 
 Datasets live in `%LOCALAPPDATA%\terrane\datasets\<name>` (on other
@@ -900,7 +903,7 @@ To start it:
   goes on.
 - Right-click a folder and choose Compare with… (on a file, Compare
   its folder with…; on the ground, Compare this folder with…). While
-  you choose, the menu of any other folder offers Compare with "<the
+  you choose, the menu of any other folder offers Compare with "\<the
   first folder>".
 - With two folders selected, press C or choose Compare these two on
   the menu, and they are compared at once; opening the tab does the
@@ -916,7 +919,7 @@ To start it:
   folders, Compare with its benchmark, Swap the compared folders and
   Clear the compared folders.
 
-Empty, the tab says what it is for and offers Compare "<folder>"
+Empty, the tab says what it is for and offers Compare "\<folder>"
 with… for the selected folder, or the one you are in, and where they
 apply Compare the 2 selected folders and Compare with its benchmark;
 under them, Same name elsewhere lists up to six folders of that name
@@ -977,7 +980,7 @@ among the 64 largest then.
 The pair is kept by path as long as the page, while you travel and
 while the tab is hidden, and follows Terrane's own renames and moves
 and their Undo. A folder moved or removed outside Terrane is said to be
-no longer there; the other's figures stay, with Compare "<the other>"
+no longer there; the other's figures stay, with Compare "\<the other>"
 with… and Clear, and the comparison returns when the folder does. One
 removed to the holding area says that restoring it, or Undo, brings
 the comparison back. Above 50,000 entries the tab says "Comparing N
@@ -1065,7 +1068,7 @@ strip, or Ctrl+K, "cleanup": Show Cleanup, or Suggest cleanup for this
 folder, whose line names the folder. The folder is the selection if it
 is a folder, else the selection's folder, else the folder you are in.
 The tab's head names it with its size, files and folders, and two
-buttons widen it: "in <parent>" and, deeper down, Whole world. Once you
+buttons widen it: "in \<parent>" and, deeper down, Whole world. Once you
 have chosen a folder the tab keeps it while you select and travel, and
 a bar under the head offers Suggest for it when you select or travel
 to another. Under the head it says what the move would free, as in

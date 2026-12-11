@@ -6,14 +6,16 @@
  *     - File Name: dev.mjs
  *     - Relative Path: tools/dev.mjs
  *     - Artifact Type: CLI
- *     - Version: 1.1.0
- *     - Date: 11/14/2026
- *     - Update: Saturday, November 14, 2026
+ *     - Version: 1.1.1
+ *     - Date: 12/10/2026
+ *     - Update: Thursday, December 10, 2026
  *     - Author: Dennis 'dendogg' Smaltz
  *     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
  *     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
  *
  * ✒ Changelog:
+ *     - 1.1.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
+ *       usage example takes a generic folder.
  *     - 1.1.0 (11/14/2026) [dendogg + Anthropic - Claude Opus 5.5] —
  *       --flavor <id> is passed to the service and saved with the target,
  *       so every later npm run dev starts in that flavor.
@@ -45,7 +47,7 @@
  *     npm run dev                             afterwards
  *
  * ✒ Examples:
- *     npm run dev -- --target "C:\Users\DnnsS\OneDrive\Desktop\dd1\projects"
+ *     npm run dev -- --target "C:\work\projects"
  *     npm run dev -- --every 30 --max-age 2
  *     npm run dev -- --no-thumbs --port 5050
  *     npm run dev -- --flavor blender         Blender's hands, kept

@@ -5,14 +5,16 @@
     - File Name: TERRANE-wordmark.svg
     - Relative Path: web/assets/logos/TERRANE-wordmark.svg
     - Artifact Type: illustration
-    - Version: 1.1.0
-    - Date: 11/12/2026
-    - Update: Thursday, November 12, 2026
+    - Version: 1.1.1
+    - Date: 12/10/2026
+    - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 1.1.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
+      description names the owner as the owner.
     - 1.1.0 (11/12/2026) [dendogg + Anthropic - Claude Opus 5.5] — No
       longer on the loading sheet: at Dennis's direction the framed
       wordmark (TERRANE-wordmark-framed.svg, from his TER.svg) took its
@@ -22,10 +24,10 @@
 
 ✒ Description:
     The solid, single-colour TERRANE wordmark, for places a one-colour
-    mark fits better than the framed one. The R and N are Dennis's
+    mark fits better than the framed one. The R and N are the owner's
     drawings, placed exactly as drawn in web/assets/temp/R-N.svg and only
     translated onto a shared baseline. The T, E and A are the earlier
-    drafts built from the R and N's own measurements; Dennis has since
+    drafts built from the R and N's own measurements; the owner has since
     drawn his own T, E and R in TER.svg, which the framed wordmark uses.
 
 ✒ Key Features:
@@ -41,7 +43,7 @@
       counter with a slant at each top corner, the R's middle band as
       the crossbar, legs 126.476 and 122.87.
     - Spacing: 80 between letters, 30 under the T's overhang (T to E).
-    - Colour: #5a97b7, the blue Dennis drew the R and N in, which sits
+    - Colour: #5a97b7, the blue the owner drew the R and N in, which sits
       between the T's light blue (#78b2cd) and dark blue (#34749a).
     - Naming: wordmark-terrane holds wordmark-letter-N-x, numbered in
       reading order (1-t to 7-e), one real path per visible letter.
@@ -144,7 +146,7 @@
       <cc:Work
          rdf:about="">
         <dc:title>TERRANE Wordmark, Solid</dc:title>
-        <dc:date>2026-11-12</dc:date>
+        <dc:date>2026-12-10</dc:date>
         <dc:creator>
           <cc:Agent>
             <dc:title>Dennis 'dendogg' Smaltz</dc:title>
@@ -161,7 +163,7 @@
           </cc:Agent>
         </dc:rights>
         <dc:language>en</dc:language>
-        <dc:description>Solid, single-colour TERRANE wordmark: R and N drawn by Dennis, T, E and A drafted in their construction. The loading sheet uses the framed wordmark instead.</dc:description>
+        <dc:description>Solid, single-colour TERRANE wordmark: R and N drawn by the owner, T, E and A drafted in their construction. The loading sheet uses the framed wordmark instead.</dc:description>
         <dc:subject>
           <rdf:Bag>
             <rdf:li>terrane</rdf:li>

@@ -4,14 +4,18 @@
     - File Name: CHANGELOG.md
     - Relative Path: CHANGELOG.md
     - Artifact Type: docs
-    - Version: 1.21.0
-    - Date: 11/15/2026
-    - Update: Sunday, November 15, 2026
+    - Version: 1.21.1
+    - Date: 12/10/2026
+    - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 1.21.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
+      entries' prose names the owner as the owner, on the owner's ruling of
+      12/10/2026; placeholders such as <name> are escaped so they render, and
+      three __terrane names are set as code.
     - 1.21.0 (11/15/2026) [dendogg + Anthropic - Claude Opus 5.5] — Records the Compare tab:
       app.js 1.23.0, index.html 1.10.0, features.js 1.8.0, landmarks.js 1.5.0, icons.js
       1.5.0, terrane.css 2.8.0 and palette.js 1.4.0, whose 1.20.0, 1.7.0, 1.5.0, 1.2.0,
@@ -264,7 +268,7 @@ short form is kept too.
 
 - 1.19.0 (11/14/2026) [dendogg + Anthropic - Claude Opus 5.5] — The right panel is called the right
   panel: ] is labelled "Hide or show the right panel" and says so; the Guide's row reads "Hide
-  ledger / right panel". In full: on Dennis's ruling the panel letters go, A over the ledger
+  ledger / right panel". In full: on the owner's ruling the panel letters go, A over the ledger
   and B over the inspector's side, since they clashed with the tab strips and named nothing a
   person needed. The words follow: togglePanel says "Right panel hidden. ] shows it again." or
   "Right panel shown, on Preview. ] hides it.", where it said "Panel B". The code's own names
@@ -291,9 +295,9 @@ short form is kept too.
   { focus }), hide(), focusTarget(host) }, frozen with the others, and the controller's own
   entry is the Inspector (order 0, icon info, show draws it, focusTarget #inspector-body). S
   gains bTab. drawBTabs rebuilds #b-tabs with the ledger's tabIcon and tabLabel, each button
-  role tab, id b-tab-<id>, data-btab (never data-tab, which names a ledger tab), aria-controls
+  role tab, id b-tab-\<id>, data-btab (never data-tab, which names a ledger tab), aria-controls
   its panel and every tab in the Tab order; it makes a missing feature panel
-  (div.b-panel#b-panel-<id>, role tabpanel, labelled by its tab, hidden) after #inspector-body
+  (div.b-panel#b-panel-\<id>, role tabpanel, labelled by its tab, hidden) after #inspector-body
   in registry order, removes the panel of a tab no longer registered, and falls back to the
   Inspector without remembering when the chosen tab is gone; fitBTabs sets data-crowded when a
   label no longer fits. chooseBTab calls the last tab's hide, marks the buttons, hides every
@@ -329,7 +333,7 @@ short form is kept too.
   kept choice and the one taken, so every browser that opens a service started with --flavor
   blender starts in Blender's flavor once. A flavor chosen in the guide afterwards is kept as
   before and survives reloads, until a launch names a different flavor. Where storage is
-  refused the launch flavor holds for the page. Asked for by Dennis, so the local service
+  refused the launch flavor holds for the page. Asked for by the owner, so the local service
   opens in Blender's hands.
 
 - 1.15.0 (11/14/2026) [dendogg + Anthropic - Claude Opus 5.5] — The sheet's polish: the ledger
@@ -368,7 +372,7 @@ short form is kept too.
   figure in a mono span.n at the right, an .sr separator before it (" · " unless given) so its
   text reads as before ("Preview · first 16 KB", and "Since MM/DD/YYYY", whose separator is a
   space); every head the controller draws uses it. The fact "Of the archive" is "Of archive". A
-  path is text with a <wbr> after every "/". actionButton takes named, which marks a button
+  path is text with a \<wbr> after every "/". actionButton takes named, which marks a button
   whose label carries a name (data-named) as one that may wrap. The legend's label words go
   through setLabel into span.text, "Kind" with " · click to isolate" as a tail a narrow window
   drops; fitLegend keeps the chips that fit whole and puts the rest behind a "+N" chip whose
@@ -404,7 +408,7 @@ short form is kept too.
   arrays back with their buffers transferred, so the main thread builds nodes and never parses
   an answer; the demo world, whose answers a worker's fetch never reaches, and a browser
   without workers decode on the main thread, and a worker that fails hands what waits on it
-  to the main thread. __terrane.regionWorker says which. After a batch lands, once the entries
+  to the main thread. `__terrane.regionWorker` says which. After a batch lands, once the entries
   held pass the budget (200,000, down to 150,000) and the view is settled (no flight, no
   transition, no layout waiting), the client lets go the least recently opened regions,
   deepest first, except the folders regionPins names (the folder you are in, the folder of
@@ -433,7 +437,7 @@ short form is kept too.
   held files (GET /api/marks?dup=1). Verify reads the top groups' files (dupfiles=4000) and
   hashes them by path, keeps what it proved by path (provedRel) and regroups later surveys
   with it (dupMap); duplicate ties reach the held box nearest each copy. api.ask and
-  api.resolveRow serve the features, and __terrane.asked counts the questions and their times.
+  api.resolveRow serve the features, and `__terrane.asked` counts the questions and their times.
   The warm start's catch-up becomes checkUp: GET /api/check is read whole (a line with error
   fails it), then each folder listed again is taken on with Model.reconcile and each new one
   with Model.ingest, parents first, so every node still there is kept; the settle sequence and
@@ -457,7 +461,7 @@ short form is kept too.
   updates the location in the next task too (queueWhere), since updateWhere can draw the ledger
   and the inspector again; buildLayout is measured as terrane:layout and drawInspector as
   terrane:inspector. The Contents sentence of a folder held in part ends "Find them with
-  in:<path>." (in:/ for the root, the path in quotes when it holds a space), now that the
+  in:\<path>." (in:/ for the root, the path in quotes when it holds a space), now that the
   service answers that search.
   After the review of Wave 4. The service reads changes from outside into its own tree, so in
   region mode a change event that says kept is asked for with kept=1 (refreshDirs' kept
@@ -478,9 +482,9 @@ short form is kept too.
   (turnPage) and say "Matches A to B of N."; a new order starts at the first page, and the
   same search asked again after a change stays on the page shown (the last page there is, when
   fewer matches remain). Select all stops with a sentence when a region fails. The Contents
-  sentence of a folder held in part ends "Find them with in:<path>: Findings turns through
+  sentence of a folder held in part ends "Find them with in:\<path>: Findings turns through
   every match, 5,000 at a time." The status line's entries follow the root's figures, as the
-  client now gives them. __terrane.evictSoon() lets regions go once the view settles, for a
+  client now gives them. `__terrane.evictSoon()` lets regions go once the view settles, for a
   check that lowered the budget. The sweep of Wave 4 found the longest task of the exit test,
   the task in which a search's answer arrives from the worker, painting the world and drawing
   the ledger twice: runQueryRegions did both, and applyQuery's show did both again in the same
@@ -597,11 +601,11 @@ short form is kept too.
   action is unavailable (a writable service): the missing note was handed to
   replaceChildren. Starting fast, a warm start: when GET /api/info names a kept tree
   (warm) and this is not snapshot mode, start() sets S.warm ({ takenAt, pending,
-  failed }), says "Drawing <name> as it was on MM/DD/YYYY HH:MM" on the loading sheet,
+  failed }), says "Drawing \<name> as it was on MM/DD/YYYY HH:MM" on the loading sheet,
   reads GET /api/warm into the model and checks it against the meta's counts (root.dc + 1
   folders, root.fc files). A tree that reads whole is surveyed (AFTER_SURVEY with { full:
   true, warm: true }), laid out, drawn and handed over from the sheet at once, with a
-  12-second notice ("Showing <name> as it was when the last session surveyed it, <date>.
+  12-second notice ("Showing \<name> as it was when the last session surveyed it, \<date>.
   Surveying it as it is now; changes wait until then."), and the change stream connects
   then, so a change on disk during the catch-up is noted; one that does not is set aside
   with the notice "The tree from the last session could not be read, so Terrane surveyed
@@ -644,7 +648,7 @@ short form is kept too.
   error notice, which now carries the service's own sentence.
 - 1.8.0 (11/13/2026) [dendogg + Anthropic - Claude Opus 5.5] — Single-key shortcuts are
   off unless turned on in the guide: letters, digits and signs act while the world or the
-  ledger list has focus, and Ctrl and Alt chords act everywhere. This was Dennis's call after
+  ledger list has focus, and Ctrl and Alt chords act everywhere. This was the owner's call after
   the hardening pass offered the setting with shortcuts on. A first key pressed before
   anything has focus therefore does nothing until the world is clicked or tabbed to; the
   page still leaves focus alone on load, so the skip link stays the first stop for Tab.
@@ -742,7 +746,7 @@ short form is kept too.
 - 1.9.0 (11/14/2026) [dendogg + Anthropic - Claude Opus 5.5] — The A and B squares leave the panel
   heads, so each tab strip runs the panel's full width; the view tools' ] toggle is named for the
   right panel. In full: span.ref "A" in the ledger's head and span.ref "B" in the inspector's are
-  removed, on Dennis's ruling that the letters clashed with the tabs and their style. The
+  removed, on the owner's ruling that the letters clashed with the tabs and their style. The
   toggle's title reads "Show or hide the right panel (])" and its aria-label "Show or hide the
   right panel".
 
@@ -817,7 +821,7 @@ short form is kept too.
 
 - 2.6.0 (11/15/2026) [dendogg + Anthropic - Claude Opus 5.5] — Imports components/cleanup.css
   after preview.css: the right panel's Cleanup tab, its head, summary, groups and rows. The
-  head reuses the inspector's title and Preview's "in <folder>" button; the body scrolls inside
+  head reuses the inspector's title and Preview's "in \<folder>" button; the body scrolls inside
   the panel; a row's box stands in the mark slot at A, its name and rule at B and its size in
   the figure column; a row left out turns to the third text colour with a "left out" tag in
   the tight capitals.
@@ -825,7 +829,7 @@ short form is kept too.
 - 2.5.0 (11/14/2026) [dendogg + Anthropic - Claude Opus 5.5] — Imports components/preview.css
   after quicklook.css: panel B's Preview tab, its head, tools, pane and foot. The head reuses the
   inspector's title, kind and name on the panel's grid (the mark at A, the words at B) with "in
-  <folder>" and the facts in mono under them; the tools are small buttons that wrap whole; the
+  \<folder>" and the facts in mono under them; the tools are small buttons that wrap whole; the
   pane scrolls inside the panel and holds the numbered text (each line's own number, drawn from
   data-n, since content-visibility scopes a counter to its chunk), the picture on the stipple, the
   player, the listing and the summary's rows; the foot's key hints are groups that never break,
@@ -1069,7 +1073,7 @@ short form is kept too.
 
 - 1.11.0 (11/14/2026) [dendogg + Anthropic - Claude Opus 5.5] — A machined finish: a narrow bevel
   with a gentle lean, flat lids, a satin roughness (0.6); pins are slimmer and lit as the boxes are.
-  In full: the first part of the precise terrain, an art direction Dennis brought for the
+  In full: the first part of the precise terrain, an art direction the owner brought for the
   world: precision-cut solids in a satin finish rather than moulded plastic. The bevel had
   been 16 % of a box's shortest side (6 % of its footprint), at least 1.6 pixels and leaning
   the normal by 1.15, so every rim caught a band of light and large masses looked inflated;
@@ -1083,7 +1087,7 @@ short form is kept too.
 - 1.10.0 (11/14/2026) [dendogg + Anthropic - Claude Opus 5.5] — A drag whose motion is none
   leaves the view alone and takes no grabbing cursor, so Blender's left and right buttons only
   click. In full: flavors.js 1.1.0 gives Blender's left and right buttons the motion none, on
-  Dennis's account of Blender's hands: the left button selects and never moves the scene, and
+  the owner's account of Blender's hands: the left button selects and never moves the scene, and
   the right button opens a menu. Until then those presses fell back to Terrane's own meanings,
   so a left drag slid the ground and a right drag orbited. Past the five-pixel slop the press is
   no longer a click, so nothing is selected and no menu opens, and the pointer moves nothing. A
@@ -1098,7 +1102,7 @@ short form is kept too.
   its heading on the level as the pointer goes up or down and turns it as it goes left or right.
   A middle press released without moving, a second within 450 ms and 8 px of the first, calls
   overview() when the flavor's overview is 'middle'. The default is Terrane's flavor. It keeps
-  what the drags meant before, except the middle button, which, on Dennis's ruling, now grabs
+  what the drags meant before, except the middle button, which, on the owner's ruling, now grabs
   the ground and moves it, with Shift orbiting the grabbed point; Blender's flavor keeps
   Blender's orbit.
 
@@ -1394,8 +1398,8 @@ short form is kept too.
 - 1.5.0 (11/15/2026) [dendogg + Anthropic - Claude Opus 5.5] — The inspector's Benchmark
   section offers Compare with now, and a Places row Compare, when the Compare tab started: the
   folder now beside its benchmark, through Compare's own key entry. In full: both run
-  api.KEYS.get('compare').run({ node, bench: true }), so Compare opens on "<name>, now" and
-  "<name>, <MM/DD/YYYY HH:MM>" with the Landmarks words for its groups (No longer here, Here
+  api.KEYS.get('compare').run({ node, bench: true }), so Compare opens on "\<name>, now" and
+  "\<name>, <MM/DD/YYYY HH:MM>" with the Landmarks words for its groups (No longer here, Here
   now, not then, Changed since, The same); a Places row offers it only while its folder is
   found, and neither button appears when Compare did not start.
 
@@ -1424,7 +1428,7 @@ short form is kept too.
   path to its entry in res.results, where it now is, leaving out an item that kept its
   name. Export and import, a section after the return point and two palette commands,
   carries places between browsers, profiles and addresses. Export places saves
-  terrane-places-<directory>-YYYY-MM-DD.json: { terrane: 'places', format: 1, root,
+  terrane-places-\<directory>-YYYY-MM-DD.json: { terrane: 'places', format: 1, root,
   source ('live' or 'snapshot'), exportedAt, benchmarks, ret, searches }, the benchmarks
   and the return point from the store's exportData() and the saved searches as kept.
   Import places… clicks a file input kept in the section (the palette's command shows
@@ -1434,7 +1438,7 @@ short form is kept too.
   case on Windows and macOS) or another source is refused with a sentence naming both,
   and nothing changes. Otherwise the store's importData() takes the benchmarks and the
   return point, the searches store's mergeSaved() the saved searches, the benchmarks are
-  found in the tree, and the notice says "Imported from <file>: 3 added, 1 updated, 2
+  found in the tree, and the notice says "Imported from \<file>: 3 added, 1 updated, 2
   skipped." (and how many did not fit in 64), with an Undo that puts back both. With a
   warm start, ready() also waits for S.warm to clear, so B and the Places, inspector and
   menu actions wait for the survey that checks the tree from the last session (the menu's
@@ -1634,7 +1638,7 @@ short form is kept too.
   and ofFile each file's { k, why, facts, near, before } from ?path&near=8, which Changed with
   it, the menu and the palette read; the menu and the palette look a file up first when it is
   not known yet. The service evaluates session:N; the page keeps its note and its date order.
-  The traverse asks ?k&files=1000&q=<qid> once per search, the session's files narrowed by the
+  The traverse asks ?k&files=1000&q=\<qid> once per search, the session's files narrowed by the
   query, and routes each through the held node nearest it (api.nearest), a folder standing for
   the files it hides. warmSessions finds them a second after the survey, in an idle callback,
   unless something read them first or a newer survey replaced them, so the Survey tab or the

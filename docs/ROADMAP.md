@@ -4,14 +4,17 @@
     - File Name: ROADMAP.md
     - Relative Path: docs/ROADMAP.md
     - Artifact Type: docs
-    - Version: 1.24.0
-    - Date: 11/15/2026
-    - Update: Sunday, November 15, 2026
+    - Version: 1.24.1
+    - Date: 12/10/2026
+    - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 1.24.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The prose
+      names the owner as the owner, and placeholders such as <name> are
+      escaped so they render.
     - 1.24.0 (11/15/2026) [dendogg + Anthropic - Claude Opus 5.5] —
       Compare is on `main`, after a look in the demo world that kept a
       row's figures whole, gave Only in heads their side's mark and a
@@ -1179,7 +1182,7 @@ docs and sweep step followed. With `main`'s Blender fix and
 2. **Panel B's strip** (`389fa87`): the `B_TABS` registry; the
    Inspector its first tab and the default, the choice kept in this
    browser; both strips taking ← →, Home and End; the Inspector drawn
-   only while chosen; a "Show <tab>" palette item for every tab; and
+   only while chosen; a "Show \<tab>" palette item for every tab; and
    paper still carrying the Inspector.
 3. **Preview** (`7b3262e`): the tab itself. Its head follows the
    selection at once and its body once the arrows rest, every read a
@@ -1457,7 +1460,7 @@ duplicate cleanup already use.
    moves still offered while the service counted; a failed count left
    the last suggestions movable; Whole world shown beside a parent that
    is the root; the offer bar and the state line as live regions beside
-   `say()`; and, left to Dennis, the folder the tab shows with nothing
+   `say()`; and, left to the owner, the folder the tab shows with nothing
    selected. It has no commit of its own.
 3. **The fixes** (`e2c7043`): every finding but the last, each with a
    check in `cleanup`, `cleanup-disk`, `cleanup-regions`, `demo`,
@@ -1465,8 +1468,8 @@ duplicate cleanup already use.
    cache, whatever its name, and `site-packages` and `dist-packages`
    are never walked; the region client says when it is `stale`, so the
    tab keeps its folder; focus finds its row, its control or its
-   group's head again; a folder gone reads "<name> is no longer there;
-   showing <parent>.", and one Terrane renames or moves is followed.
+   group's head again; a folder gone reads "\<name> is no longer there;
+   showing \<parent>.", and one Terrane renames or moves is followed.
 4. **Hardening** (`62ffaf1`): a duplicate set of thousands of copies
    draws a page of 100 rows (`dupPage`) and finds each by a `Map`.
 5. **The scenarios run** (`dcfbe23`, `afdcfb1`): `cleanup`,
@@ -1523,7 +1526,7 @@ The brief's points, as met:
   `cleanup` scenarios walking the task end to end in both passes:
   find, inspect, leave one out, move, Undo.
 
-Left open for Dennis: with nothing selected the tab shows the folder
+Left open for the owner: with nothing selected the tab shows the folder
 you are in, where the brief said the world's root. The stale
 threshold is the quick search's one year, where the brief's example
 said two years; the brief also asked for the quick search's thresholds,
@@ -1710,7 +1713,7 @@ The brief's points, as met:
   following, two tabs, storage that refuses), and the `shelf`
   scenarios walking gather, act, Undo and leave in both passes.
 
-Left open for Dennis: the brief named the existing folder picker for
+Left open for the owner: the brief named the existing folder picker for
 Move, and Terrane's is placing, which Move to… and Copy to… start, not
 a dialog. A row's kind is the kind's name as the CSV writes it,
 "Images", where the brief's walk-through wrote "Image". A disabled
@@ -1920,7 +1923,7 @@ The brief's points, as met:
   and the rest named in a note, the same-name folders come from
   `GET /api/places`, and Select all takes at most 1,000.
 - **A folder removed under it** is said in words, with the other
-  side's figures kept and Compare "<the other>" with… and Clear
+  side's figures kept and Compare "\<the other>" with… and Clear
   offered; it comes back when the folder does, and one removed to the
   holding area says that restoring it brings the comparison back.
 - **Read-only safe.** It never writes. Read-only and snapshot mode
@@ -1937,7 +1940,7 @@ The brief's points, as met:
   `compare`, `compare-modes` and `compare-regions` scenarios, which
   pass in both passes.
 
-Left open for Dennis: the brief named a saved Place beside the
+Left open for the owner: the brief named a saved Place beside the
 benchmarks; Terrane's places are benchmarks and one return point, and
 the return point, a place to stand rather than a folder measured, is
 not offered as a side. "Changed" is judged by size and last change,

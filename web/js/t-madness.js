@@ -5,14 +5,16 @@
  *     - File Name: t-madness.js
  *     - Relative Path: web/js/t-madness.js
  *     - Artifact Type: javascript
- *     - Version: 2.0.0
- *     - Date: 11/12/2026
- *     - Update: Thursday, November 12, 2026
+ *     - Version: 2.0.1
+ *     - Date: 12/10/2026
+ *     - Update: Thursday, December 10, 2026
  *     - Author: Dennis 'dendogg' Smaltz
  *     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
  *     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
  *
  * ✒ Changelog:
+ *     - 2.0.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
+ *       description names the owner as the owner.
  *     - 2.0.0 (11/12/2026) [dendogg + Anthropic - Claude Opus 5.5] — Depth
  *       and the pointer, at Dennis's direction after Magnet: the T becomes
  *       a slab on a tilting plate, with a ground shadow, lifted pieces that
@@ -23,7 +25,7 @@
  *       variants: Flood, Heartbeat, Light Cycles, Shatter and Magnet.
  *
  * ✒ Description:
- *     Ten animations for Dennis's T-madness drawing: the T cut into 230
+ *     Ten animations for the owner's T-madness drawing: the T cut into 230
  *     pieces along contour rings, from the outer frame in to the ridge
  *     line down its middle. The pieces are treated as terrain: rings are
  *     elevation, the outline is the shore. Four variants play on their

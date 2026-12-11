@@ -6,14 +6,16 @@
  *     - File Name: terrane.mjs
  *     - Relative Path: server/terrane.mjs
  *     - Artifact Type: CLI
- *     - Version: 1.8.0
- *     - Date: 11/14/2026
- *     - Update: Saturday, November 14, 2026
+ *     - Version: 1.8.1
+ *     - Date: 12/10/2026
+ *     - Update: Thursday, December 10, 2026
  *     - Author: Dennis 'dendogg' Smaltz
  *     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
  *     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
  *
  * ✒ Changelog:
+ *     - 1.8.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
+ *       usage example takes a generic folder.
  *     - 1.8.0 (11/14/2026) [dendogg + Anthropic - Claude Opus 5.5] —
  *       --flavor <id> names the flavor every page that opens this service
  *       takes once (web/js/flavors.js's ids); GET /api/info reports it as
@@ -196,7 +198,7 @@
  *     Stop it with Ctrl+C. For development, npm run dev wraps snapshot mode.
  *
  * ✒ Examples:
- *     node server/terrane.mjs "C:\Users\DnnsS\OneDrive\Desktop\dd1\projects"
+ *     node server/terrane.mjs "C:\work\projects"
  *     node server/terrane.mjs ~/Music --read-only
  *     node server/terrane.mjs /srv/share --port 5050 --no-open
  *     node server/terrane.mjs . --no-watch

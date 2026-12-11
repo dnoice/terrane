@@ -4,14 +4,16 @@
     - File Name: package.json
     - Relative Path: package.json
     - Artifact Type: config
-    - Version: 1.18.0
-    - Date: 11/15/2026
-    - Update: Sunday, November 15, 2026
+    - Version: 1.18.1
+    - Date: 12/10/2026
+    - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 1.18.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
+      wordmark script's line names the owner as the owner.
     - 1.18.0 (11/15/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
       test script ends with tools/compare-test.mjs, the Node check of the
       Compare tab's diff (web/js/diff.js).
@@ -107,7 +109,7 @@
       the same world on disk for the real service
     - thumbs: builds or updates the thumbnail dataset (Python and Pillow)
     - wordmark: builds web/assets/logos/TERRANE-wordmark-framed.svg from
-      Dennis's TER.svg and R-N.svg (Python with svgelements and shapely)
+      the owner's TER.svg and R-N.svg (Python with svgelements and shapely)
     - mark: regenerates web/js/terrane-mark.js from the T drawings and
       the framed wordmark (Python with svgelements and shapely); run it
       after changing any of them, and after wordmark

@@ -4,14 +4,17 @@
     - File Name: ARCHITECTURE.md
     - Relative Path: docs/ARCHITECTURE.md
     - Artifact Type: docs
-    - Version: 1.18.0
-    - Date: 11/15/2026
-    - Update: Sunday, November 15, 2026
+    - Version: 1.18.1
+    - Date: 12/10/2026
+    - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 1.18.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The prose
+      names the owner as the owner, and placeholders such as <folder> are
+      escaped so they render.
     - 1.18.0 (11/15/2026) [dendogg + Anthropic - Claude Opus 5.5] —
       Compare, on branch `tab-compare`. It adds no route: the service
       section says which it reads. Scale adds how Compare works out and
@@ -243,7 +246,7 @@
 
 The first build was a squarified treemap extruded into terraces, shown
 from outside through an orthographic camera, re-rooted on a fixed table
-each time a folder was entered. It worked and was legible. Dennis's
+each time a folder was entered. It worked and was legible. The owner's
 verdict was that it was a 3D arrangement on a 2D plane, a thing you look
 at and not a place you are in, and that adding a first-person camera to
 it would not change that.
@@ -553,7 +556,7 @@ checks it against the disk by folder modification times.
   says so once when it starts. Otherwise `--read-only` still writes the
   cache, which is outside the directory, and `--no-warm` writes nothing.
 - **Drawn at once.** With `info.warm` set, and not in snapshot mode,
-  `start()` sets `S.warm`, says "Drawing <name> as it was on MM/DD/YYYY
+  `start()` sets `S.warm`, says "Drawing \<name> as it was on MM/DD/YYYY
   HH:MM" on the loading sheet and reads `GET /api/warm` into the model.
   When the root's counts match the meta's (`root.dc + 1` folders,
   `root.fc` files), it surveys, runs `AFTER_SURVEY` with `{ full: true,
@@ -1267,7 +1270,7 @@ Choices and their reasons:
 - With nothing selected, Cleanup shows the folder you are in, where
   the brief said the world's root. It was kept, so that opening the tab
   from where you stand shows that place, and Whole world is one press
-  away; the choice is Dennis's to confirm or reverse.
+  away; the choice is the owner's to confirm or reverse.
 - The Shelf knows an item by its path. It follows Terrane's own
   renames and moves and their Undo (and another tab on the directory
   in this browser takes what it followed from storage), but one made
@@ -1541,7 +1544,7 @@ direction is a survey sheet around a plaster world.
   showing live work loop (the status lamp, a running copy, the loading
   sheet while it waits for the first survey). Under
   `prefers-reduced-motion` every animation resolves to its end state.
-- **Mark and loading sheet**: the T is Dennis's drawing, an inlaid
+- **Mark and loading sheet**: the T is the owner's drawing, an inlaid
   channel in four pigments around a white face. The TERRANE wordmark
   (`web/assets/logos/TERRANE-wordmark-framed.svg`) is built the way he
   drew the letters in `TER.svg`: a near-white face inside a frame of
@@ -1578,7 +1581,7 @@ direction is a survey sheet around a plaster world.
   (`data-crowded`, which two tabs never reach), only the chosen tab
   keeps its words, and the others keep theirs as their name and title.
   Preview's head is the inspector's on the panel's grid: the kind's mark
-  at A and its words at B, the name, then "in <folder>" and the facts in
+  at A and its words at B, the name, then "in \<folder>" and the facts in
   mono. Its pane scrolls inside the panel and holds the text beside a
   gutter of line numbers, the picture on the stipple, the player, the
   listing or the summary's rows. Each line carries its own number
@@ -1587,7 +1590,7 @@ direction is a survey sheet around a plaster world.
   `content-visibility` scopes counters. Its foot's key hints are groups
   that never break, each dot held to the hint before it, so no line
   begins with one. Cleanup's head is the inspector's too: "Suggestions
-  for" in the kind's place, the folder's name, Preview's "in <folder>"
+  for" in the kind's place, the folder's name, Preview's "in \<folder>"
   button as the way up beside Whole world, and the facts in mono. Its
   summary sets "Could free …" and the holding area's sentence at A over
   one wide button. Its four groups are the ledger's disclosures, the
@@ -1727,8 +1730,8 @@ and the rest still run.
 | `SURVEY` | `{ build(survey) }`: a Survey tab section: Working sessions 5, Quick searches 7, the controller's lists 10 to 50, Export as CSV 95 | the controller, Session traverse, Totals and quick searches, Export |
 | `LEDGER_SUB` | `{ tab, build(ctx) }`, ctx `{ items, search, focus }`: controls on the Contents or Findings count row, in a `span.sub-tools` after the count, each with a `data-k` so a redraw keeps focus on it; a tool is a 24 px icon button (`btn btn-icon sub-tool`) at the row's end: the selection's total 10, Save search… 50, Add all to the shelf 55, Export CSV 60 | Totals, Search history, Shelf, Export |
 | `LAYOUT_OPTS` | `{ options(opts) }`, merged into the layout's one options object | Time (`asOf`), Interiors (`inside`, `aliases`) |
-| `MENU` | `{ items(node, ctx), many(nodes, ctx) }`, at least one: `items` is a group after Open, Reveal and Copy path, or at the end for the folder you are in; `many` follows Copy paths in the menu of several, ctx `{ ro, off }` | Landmarks, Interiors, Session traverse, Remembered view (Copy link), Batch rename, Shelf (24: Add to shelf or Take off the shelf, with K; Add this folder to shelf; Add N items to the shelf), Cleanup (25: Suggest cleanup here, in its folder, or for this folder), Compare (26: Compare with…, Compare its folder with… or Compare this folder with…; Compare with its benchmark; while comparing, Compare with its match or Select its match; while choosing, Compare with "<the first folder>"; and, for two selected, Compare these two), Copy as, Terminal |
-| `COMMANDS` | `{ section, items() }`, each item `{ label, detail, hint, run(), off }`: the palette's actions that have no key, asked each time it opens; `off` is the reason an item cannot run | Landmarks, Session traverse, Palette (and a "Show <tab>" item for every `B_TABS` entry, listed first when a query of three letters or more begins the tab's name), Remembered view, Search history, Totals and quick searches, Preview (Wrap lines), Batch rename, Duplicate cleanup, Cleanup (Suggest cleanup for this folder, its detail naming the folder), Shelf (Add to shelf or Take off the shelf with K, Add this folder to shelf, Add all results to shelf, and the actions on everything on the shelf), Compare (Compare with…, Compare the two selected folders, Compare with its benchmark, Swap the compared folders, Clear the compared folders), Copy as, Export, Terminal |
+| `MENU` | `{ items(node, ctx), many(nodes, ctx) }`, at least one: `items` is a group after Open, Reveal and Copy path, or at the end for the folder you are in; `many` follows Copy paths in the menu of several, ctx `{ ro, off }` | Landmarks, Interiors, Session traverse, Remembered view (Copy link), Batch rename, Shelf (24: Add to shelf or Take off the shelf, with K; Add this folder to shelf; Add N items to the shelf), Cleanup (25: Suggest cleanup here, in its folder, or for this folder), Compare (26: Compare with…, Compare its folder with… or Compare this folder with…; Compare with its benchmark; while comparing, Compare with its match or Select its match; while choosing, Compare with "\<the first folder>"; and, for two selected, Compare these two), Copy as, Terminal |
+| `COMMANDS` | `{ section, items() }`, each item `{ label, detail, hint, run(), off }`: the palette's actions that have no key, asked each time it opens; `off` is the reason an item cannot run | Landmarks, Session traverse, Palette (and a "Show \<tab>" item for every `B_TABS` entry, listed first when a query of three letters or more begins the tab's name), Remembered view, Search history, Totals and quick searches, Preview (Wrap lines), Batch rename, Duplicate cleanup, Cleanup (Suggest cleanup for this folder, its detail naming the folder), Shelf (Add to shelf or Take off the shelf with K, Add this folder to shelf, Add all results to shelf, and the actions on everything on the shelf), Compare (Compare with…, Compare the two selected folders, Compare with its benchmark, Swap the compared folders, Clear the compared folders), Copy as, Export, Terminal |
 | `RENAME_MANY` | `{ run(nodes) }`, the first entry wins: what F2 does with more than one item selected; with one, F2 is the single rename | Batch rename |
 | `DUP_GROUP` | `{ build(group, ctx) }`, ctx `{ node, where, ro }`: under a group of duplicate candidates, in the inspector's copies (`where: 'inspector'`) and after each group in the Survey (`'survey'`) | Duplicate cleanup |
 | `QUERY.is`, `QUERY.prefix` | `is:<word>` and `<name>:<value>` search tokens; built-in tokens cannot be replaced | Landmarks (`is:benchmark`), Session traverse (`session:N`), Search history (`in:`) |
@@ -1856,7 +1859,7 @@ seams in the controller because the banner, the clicks, Enter and
 Escape at 20 are its own, as placing's are. Landmarks reaches Compare
 through its `KEYS` entry, `run({ node, bench: true })`, for Compare
 with now and a Places row's Compare, so neither module imports the
-other; and the palette's "Show <tab>" items carry their tab's id, so
+other; and the palette's "Show \<tab>" items carry their tab's id, so
 a query that begins a tab's name lists that tab's Show item first.
 Compare reads `resolve`, `resolveAll`, `ensure`, `nearest`, `ask`,
 `listCursor`, `kindTone`, `setFocus` and `selectAll` as they were.
